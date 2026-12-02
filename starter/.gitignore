@@ -1,0 +1,8 @@
+# Local app state and temporary files, not a privacy boundary.
+.obsidian/
+.trash/
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
